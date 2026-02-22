@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">My Messenger</string>
+    <string name="hint">Enter a message</string>
+    <string name="send">Send Message</string>
+    <string name="ClientView">🧑 Client Activity</string>
+    <string name="EmployeeView">👩 Employee Activity</string>
+    <string-array name="client_options">
+        <item>Generic Messages</item>
+        <item>Check price</item>
+        <item>Check availability</item>
+        <item>Place order</item>
+    </string-array>
+    <string-array name="employee_responses">
+        <item>Generic Messages</item>
+        <item>Send current price</item>
+        <item>Confirm availability</item>
+        <item>Process order</item>
+    </string-array>
+</resources>
